@@ -1,19 +1,21 @@
-Ideation and Prototyping  
-DM-GY 6053 B (16917)
+# Ideation and Prototyping    
+DM-UY 1143, Section C  
 NYU | Tandon School of Engineering  
-Fall 2018  
+Technology, Culture and Society  
+Integrated Digital Media  
+Fall 2019  
   
   
 ## Section Information  
 
 Instructor: Dalit Shalom  
 Email: dalit@nyu.edu  
-Office Hours: TBD by appointment  
-Thursdays, 6:30PM-­9:20PM  
-2 MetroTech, Room 824, unless informed otherwise  
+Office Hours: Fridays, 3-4pm by appointment    
+Mondays and Wednesday, 8:30AM-­10:20AM  
+UPDATE ADDRESS AND ROOM NUMBER, unless informed otherwise  
 
   
-## Course Communication  
+## Course Communication  [UPDATE]
 
 Course site: https://newclasses.nyu.edu/portal/site/1bed3264-083b-4634-a30d-5cb072d394f9/
 
@@ -32,12 +34,16 @@ Course Slack channel: https://ip-fall-2018.slack.com (invite only)
 The purpose of the Slack channel is to allow for direct communication among students, posting course-related announcements, discussion and questions. Feel free to share web-related links, articles, and inspiration. This is also a great place to ask questions about what you're working on or things you're struggling with technically. You may, of course, email me individually, but most likely someone else in the class has the same question so it's a great way to learn from each other.  The Slack channel is a safe and honoring space. Inappropriate content or conduct will not be tolerated under any circumstances. Students abusing the Slack channel will immediately be removed and adhere to consequences that may result in your final grade. For anything lengthy, personal requests or feedback, please use email to contact me and not Slack.  
 
 ## Important dates
-* First day of class: Sep 6, 2018 
-* Last day of class: Dec 13, 2018
-* Drop/Add Date: Sep 17, 2018
-* No Class: Sep 27, 2018 (Alternative date TBD)
+* First day of class: Sep 4, 2019  
+* Drop/Add Date: Sep 16, 2019  
+* Fall recess (no class) Oct 14, 2019  
+* Monday schedule (class on Tuesday): Oct 15, 2019  
+* Thanksgiving break (no class): Nov 27, 2019
+* Last day of class: Dec 11, 2019
 
-Please reference the [NYU Academic Calendar](https://www.nyu.edu/registrar/calendars/university-academic-calendar.html#1188) for important dates throughout the semester  
+* No Classes: Sep 30, 2019 and Oct 9, 2019 (Alternative date TBD)
+
+Please reference the [NYU Academic Calendar](https://www.nyu.edu/registrar/calendars/university-academic-calendar.html#1198) for important dates throughout the semester  
   
 ## Course Description
 In this class, the creative process will be investigated in order to generate ideas for art, design, technology, and business endeavors. The course will show how ideation, design research & thinking, and prototyping can inspire, inform, and bring depth to what we ultimately create. Students will expand their arsenal of design research skills, learn how to think critically about their audience, content, form, processes, and deliverables, as well as understand the importance of utilizing more than one research and design strategy.  
@@ -49,26 +55,26 @@ In this class, the creative process will be investigated in order to generate id
 * Develop critical thinking skills that will allow to analyze and position work within cultural, historical, aesthetic, economic, and technological contexts. 
 * Develop collaboration skills to actively and effectively work in a team or group. 
 * Develop a rigorous, iterative process for looking, questioning, thinking, making, and communicating that challenges assumptions and preconceived ideas 
-* Use imagination to create something entirely new & innovative OR to reinvent an old idea into something new   
+* Use imagination to create something entirely new & innovative / to reinvent an old idea into something new   
   
   
 ## Learning Outcomes
 By the end of the course, students should be able to:
-* Search and spot ideas, and transform these invisible ideas into visible realizations 
+* Search for and identify ideas, and transform these invisible ideas into visible realizations 
 * Have the ability to examine ideas and provide critical feedback in an articulate manner 
 * Have a strong sense of time management skills 
 * Feel empowered to assess one’s own ideas, and to edit, iterate and transform however appropriate   
+* Know how to navigate and contribute in a collaborative environment  
   
   
 ## Work & Requirements
 ### Attendance
 Attendance is mandatory and will be taken at the beginning of each class.  
-This class meets for 2 hours and 50 minutes per week. We have a lot of material to go through, so come on time. Students who arrive later than 10 minutes after the class started will be marked late. Students who arrive later than 20 minutes after the beginning of class will be marked absent.
+We have a lot of material to go through, so come on time. Students who arrive later than 5 minutes after the class started will be marked late. Students who arrive later than 15 minutes after the beginning of class will be marked absent.
 If you know in advance that you will not be able to attend a class, email me beforehand.
 * 3 unexcused latenesses = one absence. 
 * 3 unexcused absences = one grade decrease (e.g. an A becomes a B). 
-* More than 3 unexcused absences a student will receive a failing grade. 
-The full academic calendar is [here](https://www.nyu.edu/registrar/calendars/university-academic-calendar.html) for your reference.  
+* More than 3 unexcused absences a student will receive a failing grade.   
   
   
 ### Participation
@@ -92,12 +98,13 @@ Each week you’ll have a homework assignment that requires synthesis of the mat
 1 team of 2 students per week, see list and details [here](https://github.com/dashalom/ideation-and-prototyping-fall-2018/wiki/Presentations). Each team will prepare a thoughtful presentation on a creator of their choice, (presented weekly by an assigned team), as well as an annotated bibliography due at the end of the course (December 13, 2018).     
   
 **3. Creative Input / Output assignment**  
- This is a semester-long assignment to be documented on your Process Website, captured once every two weeks (bi-weekly). Each week’s discovery log is due by 12pm on Thursdays BEFORE the beginning of class. Choose one for the entire semester: 
+ This is a two-week individual assignment to be documented on your Process Website. You will be asked to choose either: 
 * Creative Input: Discovery Log  
-* Creative Output: Process Project, Individual (or Collaborative)   
+* Creative Output: Process Project  
+More details to come.    
   
 _Creative Input: Discovery Log_    
-What’s new and different in your life in the following categories? Why does it appeal to you or not? Post on your process website on a bi-weekly basis.
+What’s new and different in your life in the following categories? Why does it appeal to you or not? Post your discoveries on your process website every day for two weeks.
 * Entertainment (Movies, Sports, Theater, Music, Museums, Zoos, Theme Parks, etc.) 
 * Media (Newspapers, Magazines, Books, TV, Radio, Internet, etc.) 
 * Food (Restaurants, Snacks, Home-Cooked Meals, Etc.) 
@@ -105,13 +112,12 @@ What’s new and different in your life in the following categories? Why does it
 * People (Friends, Strangers, Customers, Co-workers, etc.) 
 * Non-school Lectures, Workshops, and Documentaries. 
 If you didn’t discover anything new, post literally that you did not discover anything new this week.  
-I suggest not to wait until the last minute, but rather post as you discover.
-Discovery logs can NOT be submitted after each due date.
+Post daily as you discover -- Discovery Logs can NOT be submitted after each due date.  
   
-_Creative Output: Process Project, Individual (or Collaborative)_  
-Following a bi-weekly schedule, create and promote a self- or team- directed project using social media and/or analog promotional materials. 
+_Creative Output: Process Project_  
+Following a daily schedule for two weeks, create and promote a self-directed project using media and materials of your choice, digital or analog. 
   
-Post or embed within your process website your chosen schedule with specific dates and share the link with your instructor. Some references for the Process Project include:
+Post daily as you create -- discovery logs can NOT be submitted after each due date. Some references for the Process Project include:
 * [Michael Beirut Five Years of 100 Days](http://designobserver.com/feature/five-years-of-100-days/24678) 
 * [Stefan G. Bucher's Daily Monster](http://www.dailymonster.ink/) 
 * [30 Motion Tests in 30 Seconds Plus Interview](http://greyscalegorilla.com/blog/2011/01/30-motion-tests-in-30-seconds-plus-interview)
@@ -128,11 +134,11 @@ Throughout this course, you will synthesize what you are noticing in your notebo
   
 There will be two self-assessments for the course. One will be due at midterm and the other at the end of the semester. These reflective writings will require you to critically evaluate your process and execution in the class.  
   
-**5. Midterm Project (Due Week 7)**  
- Your midterm project will be team-based and delivered on October 25, 2017. Details to follow.     
+**5. Midterm Project**  
+ Your midterm project will be team-based and delivered on October 21 and 23, 2019. Details to follow.     
   
-**6. Final Project (Due Week 14)**  
-Your final project will be team-based and delivered on December 13, 2017. Details to follow. 
+**6. Final Project**  
+Your final project will be team-based and delivered on December 9 and 11, 2019. Details to follow. 
 
 ### Required Supplies
 * A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, etc.)) 
@@ -156,18 +162,15 @@ The following list of required readings may be incomplete and is subject to chan
 * [Everything Is A Remix](http://everythingisaremix.info/watch-the-series)
 * [Ira Glass on storytelling](http://www.youtube.com/watch?v=loxJ3FtCJJA)
 
-
 ## Grading Criteria
 Students will be assessed on both technical skills as well as critical thinking, creativity and presentation. Grades are based on completion and quality of projects, homework assignments, class participation and attendance. Assignment due dates are hard dates, which means points will be deducted for late assignments and homework. 
 Final grades in the course will reflect the following:
 * Participation and Attendance - 15% 
-* Weekly homework assignments - 15% 
-* Examining the creative process | Presentation and Annotated Bibliography - 10%  
+* Assignments - 15% 
+* Examining the creative process | Presentation - 10%  
 * Creative Input / Output - 10% 
-* Process website and documentation - 8% 
-* Self Assessments 5% (2.5% each) 
-* Field trip assessment (museum or gallery visit, talk, or meetup) 5%  
-* Midterm Project - 12% 
+* Process website and documentation - 15%  
+* Midterm Project - 15% 
 * Final Project - 20%   
   
 And in general, grades are determined according to the following breakdown:
@@ -183,13 +186,15 @@ And in general, grades are determined according to the following breakdown:
 * D Inadequate (Deficient, but passing) 
 * F Unacceptable (The performance and/or attendance of the student has failed course requirements.)     
   
-Please note: Assignments must be shared with me by 6pm on Wednesday evenings, so that I have enough time to look them over before class. 5% will be deducted per late assignment per day.  
+Please note: Unless specified otherwise, assignments must be shared with me by 6pm on Monday evenings, so that I have enough time to look them over before class. Assignments submitted after will be considered late.  
+  
   
 ## Course Policies
 As an instructor and part of NYU, I am committed to maintaining a positive learning environment where people can safely ask questions, engage in thoughtful discussion and challenge themselves both academically and creatively.   
   
+  
 ## Use of technology in class
-Laptop computers and other mobile devices are invaluable tools for artists, designers, and students when used responsibly. However, this technology can also be incredibly distracting, especially in the classroom. When in class, you may use your laptops and other devices for any activities pertaining to the course: taking notes, researching material relevant to our readings and discussions, doing homework, making class presentations, etc. However, the following uses are unacceptable: checking email, instant messaging, texting, using social networking sites such as facebook, etc. Also, during class screenings, your laptops should not be used.  
+Laptop computers and other mobile devices are invaluable tools for artists, designers, and students when used responsibly. However, this technology can also be incredibly distracting, especially in the classroom. When in class, you may use your laptops and other devices for any activities pertaining to the course: taking notes, researching material relevant to our readings and discussions, doing homework, making class presentations, etc. However, the following uses are unacceptable: checking email, instant messaging, texting, using social networking sites such as Facebook, etc. Also, during class screenings, your laptops should not be used.  
   
   
 ## Shop training
