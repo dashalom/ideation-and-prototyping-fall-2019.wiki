@@ -29,7 +29,7 @@ Course notes: https://github.com/dashalom/ideation-and-prototyping-fall-2018/wik
 
 ***
  
-Course Slack channel: https://ip-fall-2018.slack.com (invite only)  
+Course Slack channel: https://ip-fall-2019.slack.com (by invite only)  
   
 The purpose of the Slack channel is to allow for direct communication among students, posting course-related announcements, discussion and questions. Feel free to share web-related links, articles, and inspiration. This is also a great place to ask questions about what you're working on or things you're struggling with technically. You may, of course, email me individually, but most likely someone else in the class has the same question so it's a great way to learn from each other.  The Slack channel is a safe and honoring space. Inappropriate content or conduct will not be tolerated under any circumstances. Students abusing the Slack channel will immediately be removed and adhere to consequences that may result in your final grade. For anything lengthy, personal requests or feedback, please use email to contact me and not Slack.  
 
