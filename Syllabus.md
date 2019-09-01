@@ -21,11 +21,11 @@ Course site: https://newclasses.nyu.edu/portal/site/1bed3264-083b-4634-a30d-5cb0
 
 ***
   
-Course syllabus: https://github.com/dashalom/ideation-and-prototyping-fall-2018/wiki/syllabus
+Course syllabus: https://github.com/dashalom/ideation-and-prototyping-fall-2019/wiki/syllabus
 
 ***
      
-Course notes: https://github.com/dashalom/ideation-and-prototyping-fall-2018/wiki/notes 
+Course notes: https://github.com/dashalom/ideation-and-prototyping-fall-2019/wiki/notes 
 
 ***
  
