@@ -17,7 +17,7 @@ UPDATE ADDRESS AND ROOM NUMBER, unless informed otherwise
   
 ## Course Communication  [UPDATE]
 
-Course site: https://newclasses.nyu.edu/portal/site/1bed3264-083b-4634-a30d-5cb072d394f9/
+Course site: https://newclasses.nyu.edu/portal/site/3352c181-e7b2-41b4-af8a-14e02014d59e
 
 ***
   
