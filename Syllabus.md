@@ -7,7 +7,7 @@ Fall 2019
   
 370 Jay Street  
 Room 413 | 4th floor  
-8:30am  
+Mondays and Wednesdays | 8:30am  
   
   
 ## Section Information  
