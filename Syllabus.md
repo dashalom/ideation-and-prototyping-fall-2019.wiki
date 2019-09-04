@@ -187,7 +187,7 @@ And in general, grades are determined according to the following breakdown:
 * D Inadequate (Deficient, but passing) 
 * F Unacceptable (The performance and/or attendance of the student has failed course requirements.)     
   
-Please note: Unless specified otherwise, assignments must be shared with me by 6pm on Monday evenings, so that I have enough time to look them over before class. Assignments submitted after will be considered late.  
+Please note: Assignments must be shared with me by the specified time, so that I have enough time to look them over before class. Assignments submitted after will be considered late.  
   
   
 ## Course Policies
