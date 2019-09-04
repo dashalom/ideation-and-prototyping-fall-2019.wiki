@@ -16,7 +16,7 @@ Mondays and Wednesday, 8:30AM-­10:20AM
 Room 413 | 4th floor  
   
   
-## Course Communication  [UPDATE]
+## Course Communication  
 
 Course site: https://newclasses.nyu.edu/portal/site/3352c181-e7b2-41b4-af8a-14e02014d59e
 
