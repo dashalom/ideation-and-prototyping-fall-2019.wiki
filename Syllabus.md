@@ -4,11 +4,7 @@ NYU | Tandon School of Engineering
 Technology, Culture and Society  
 Integrated Digital Media  
 Fall 2019    
-  
-370 Jay Street  
-Room 413 | 4th floor  
-Mondays and Wednesdays | 8:30am  
-  
+   
   
 ## Section Information  
 
@@ -16,8 +12,9 @@ Instructor: Dalit Shalom
 Email: dalit@nyu.edu  
 Office Hours: Fridays, 3-4pm by appointment    
 Mondays and Wednesday, 8:30AM-­10:20AM  
-UPDATE ADDRESS AND ROOM NUMBER, unless informed otherwise  
-
+370 Jay Street  
+Room 413 | 4th floor  
+  
   
 ## Course Communication  [UPDATE]
 
