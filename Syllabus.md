@@ -3,7 +3,11 @@ DM-UY 1143, Section C
 NYU | Tandon School of Engineering  
 Technology, Culture and Society  
 Integrated Digital Media  
-Fall 2019  
+Fall 2019    
+  
+370 Jay Street  
+Room 413 | 4th floor  
+8:30am  
   
   
 ## Section Information  
