@@ -78,6 +78,3 @@ You can access NYU Tandon’s Bern Dibner Library [here](http://library.poly.edu
 The key to your research is a proliferation of references on your subject, particularly interviews, sketchbooks, notebooks, and/or journals or other reflective writing which can give your team insights into the research and design processes of your subject.
 
 ***
-
-
-Presentation date: Student: Topic
