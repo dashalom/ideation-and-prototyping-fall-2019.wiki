@@ -1,5 +1,4 @@
 ## Sep 9, 2019
-***
 * Started a discussion about triggers for good ideas
 * Discussed the importance of an iterative process (ex.: evolving the Superman comic, Pixar user testing)
 * Watched OK Go! video, [_This Too Shall Pass_](https://www.youtube.com/watch?v=qybUFnY7Y8w&feature=youtu.be) 
