@@ -3,7 +3,16 @@ Below is the weekly breakdown of your Presentations for Examining the Creative P
 
 
 ***
-
+### Presentation groups, topics and dates:
+* Melia/Clare: Walt Disney - Sep 11, 2019
+* Jaye/Morgan: Twyla Tharp - Sep 18, 2019
+* Jessica/Ty: Yayoi Kusama - Sep 25, 2019
+* Sammy/McCoy: Jony Ive - Oct 2, 2019
+* Jason/Eric (Jinrui): Henry Ford - Oct 16, 2019
+* James/Alex: Leonardo DiVinci - Oct 30, 2019
+* Josephine/Joan: Stephen King - Nov 6, 2019
+* Emily/Prismo: Miyazaki Hayao - Nov 13, 2019
+* Esabel, Lindsey, Shyam: JK Rowling - Nov 20, 2019
 ***
 
 ## Examining the Creative Process | Presentation & Annotated Bibliography  
