@@ -12,6 +12,7 @@ On your process website, write a post responding to the video, [_Everything is a
 
 This assignment is due Saturday, Sep 14, by 6pm.
 
+***
   
 ### Sep 11, 2019  
 * Presentation by Malia and Clare about Walt Disney’s creative process.
