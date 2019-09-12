@@ -17,12 +17,12 @@ This assignment is due Saturday, Sep 14, by 6pm.
 ### Sep 11, 2019  
 * Presentation by Malia and Clare about Walt Disney’s creative process.
 * Started talking about the creative process:
-- Idea
-- Refinement (research)
-- Sketch (visualize)
-- Prototype
-- Test <> Iterate (cycle)
-- Final work
+1. - Idea
+2. - Refinement (research)
+3. - Sketch (visualize)
+4. - Prototype
+5. - Test <> Iterate (cycle)
+6. - Final work
 * Watched [_Where Do Ideas Come From?_](https://vimeo.com/223635321) Short video
 * Talked more granular about where ideas come from:
 - Association
