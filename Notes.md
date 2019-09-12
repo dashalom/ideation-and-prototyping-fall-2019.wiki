@@ -17,9 +17,9 @@ This assignment is due Saturday, Sep 14, by 6pm.
 ### Sep 11, 2019  
 * Presentation by Malia and Clare about Walt Disney’s creative process.
 * Started talking about the creative process:
- - Idea
- - Refinement (research)
- - Sketch (visualize)
+** Idea
+** Refinement (research)
+** Sketch (visualize)
  - Prototype
  - Test <> Iterate (cycle)
  - Final work
