@@ -30,5 +30,5 @@ This assignment is due Saturday, Sep 14, by 6pm.
   * Opportunity
   * Coincidence
 * Did two ideation exercises in class:
-  * `Association sun`
+  * Association sun
   * Lateral thinking 
