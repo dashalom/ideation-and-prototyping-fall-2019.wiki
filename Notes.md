@@ -41,16 +41,19 @@ This assignment is due Saturday, Sep 14, by 6pm.
   
 ### Homework
 **Creative expression** (post on Slack #assignments)  
- Select one of the following concepts and create a creative expression:
+ Select one of the following concepts and create a creative expression:  
+  
 * Fear
 * Success
 * Wholesome
 * Curiosity
 * Impulse
-* Love 
+* Love   
+  
 Your creative expression should have two parts. They need to work together but show two different interpretations. The exercise is also not to create two identical expressions, but taking advantage of the constraints of each format and using it to your benefit.
 * 20 x 30in format (any material of your choice: paper, wood, acrylic…)
-* Matchbox (the only condition here is the matchbox. Whatever goes inside is entirely up to you). 
+* Matchbox (the only condition here is the matchbox. Whatever goes inside is entirely up to you).   
+  
 Write a short blurb about your process and thoughts on your process website, along with a moodboard showing inspiration. Post the link to the #assignments channel on Slack.
 
 Due next Monday in class (two expressions and your moodboard), and on process site by **Sep 23, 6pm**
