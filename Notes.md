@@ -46,7 +46,7 @@ This assignment is due Saturday, Sep 14, by 6pm.
 * Fear
 * Success
 * Wholesome
-* Curiosity
+* Curiosity  
 * Impulse
 * Love   
   
@@ -57,3 +57,16 @@ Your creative expression should have two parts. They need to work together but s
 Write a short blurb about your process and thoughts on your process website, along with a moodboard showing inspiration. Post the link to the #assignments channel on Slack.
 
 Due next Monday in class (two expressions and your moodboard), and on process site by **Sep 23, 6pm**
+  
+***
+  
+### Sep 18, 2019  
+  
+**Documentation**  
+We talked about what makes for good comprehensive documentation. We looked at [this experiment](https://sweets.seriouseats.com/2013/12/the-food-lab-the-best-chocolate-chip-cookies.html) that attempts to figure out the best recipe for chocolate chip cookies. We also talked about some tips for camera techniques that can provide great photos Have a look at [this link](https://www.apple.com/iphone/photography-how-to/) for some of the techniques that came up.  
+  
+**Sketching**  
+We did some quick exercises in class to get comfortable with drawing elementary shapes. We then practiced sketching hands and body movement. [This link](https://design.tutsplus.com/tutorials/how-to-draw-a-stick-figure-a-complex-guide--cms-23620) is a good recap.  
+  
+**Critique etiquette**  
+The critique is a corrective step in the creative process that allows different ways of thinking to reach common ground. It is common for designers to become emotionally attached to their ideas. Try to focus that emotion to the problem instead of a particular solution. This way you will always seek the best answer, not the most liked answer. As the person providing feedback as well as the person receiving it, treat feedback as objective comments that aren't directed or intended to be personal. Try to root your rationale in reason.
